@@ -1,0 +1,17 @@
+{
+  "name": "RupeeFlow — Personal Budget & Expense Tracker",
+  "short_name": "RupeeFlow",
+  "description": "Personal budget, expense, income, and savings tracker in Indian Rupees (₹).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
